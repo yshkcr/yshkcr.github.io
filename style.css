@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anonymous+Pro&display=swap');
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Anonymous Pro', monospace;
+    line-height: 1.5;
+    -webkit-font-smoothing: subpixel-antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+.content {
+    max-width: 42rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 3rem 1.5rem;
+}
+
+@media (max-width: 480px) {
+    .content {
+        padding: 2rem 1rem;
+    }
+
+    h1 {
+        font-size: 1.25rem;
+        line-height: 1.75rem;
+    }
+
+    h2 {
+        font-size: 1.1rem;
+        line-height: 1.5rem;
+        margin-top: 1.5rem;
+    }
+
+    body {
+        font-size: 0.9rem;
+    }
+
+    .footer {
+        margin-top: 2rem;
+    }
+}
+
+h1,
+h2 {
+    font-family: 'Doto', sans-serif;
+    font-weight: 400;
+}
+
+h1 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  margin-top: 2rem;
+}
+
+p {
+    margin-top: 1rem;
+}
+
+ul {
+    margin-top: 0.5rem;
+    list-style-position: inside;
+    list-style-type: disc;
+    padding-left: 0;
+}
+
+.links {
+    list-style: none;
+}
+
+.links li+li {
+    margin-top: 0.25rem;
+}
+
+a {
+    color: inherit;
+    text-decoration-line: underline;
+    text-underline-offset: 3px;
+    transition: opacity 0.2s ease;
+}
+
+a:hover {
+    opacity: 0.7;
+}
+
+.footer {
+    margin-top: 3rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    opacity: 0.6;
+}
+
+.eof {
+    margin-top: 1rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    opacity: 0.4;
+}
+
+.makeitblink {
+    display: inline-block;
+    width: 0.6em;
+    height: 1.2em;
+    background-color: #fff;
+    margin-left: 0.1rem;
+    vertical-align: text-bottom;
+    animation: blink 1s step-end infinite;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
